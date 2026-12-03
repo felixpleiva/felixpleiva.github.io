@@ -1,20 +1,13 @@
 ---
 title: "Blog"
-pagetitle: "Blog — Félix P. Leiva"
-description: "Notes on R, Bayesian models, macrophysiology, and reproducible workflows."
-listing:
-  contents: posts
-  type: default
-  sort: "date desc"
-  categories: true
-  feed: true
-  fields: [date, title, description, categories, image, reading-time]
-  sort-ui: false
-  filter-ui: true
-  image-align: right
-  image-height: "150px"
+description: "Notes on research, data analysis, and useful tools."
 toc: false
-page-layout: full
 ---
 
-Notes on R, Bayesian thermal-tolerance models, and the occasional reproducibility rant. Most posts are written in Quarto from real R code that you can copy and adapt.
+## Under construction
+
+I am putting together a collection of notes, examples, and resources from my research.
+
+I plan to share practical tips on working with data, fitting models, making figures, and using tools such as R, Quarto, and Positron. Some posts will focus on questions from my own field, while others may be useful to researchers working in different areas.
+
+This section is still under construction. I will add posts as time allows.

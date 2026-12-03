@@ -7,18 +7,11 @@
     "text": "2025–present | Coordinator, Radboud University, the Netherlands. MSc: Orientation in Biology and Environmental Sciences, over 40 students.\n2022 | Guest lecturer, Radboud University, the Netherlands. MSc: Adaptation Physiology, over 20 students.\n2020 | Guest lecturer and tutor, Universidad de Los Lagos, Chile. PhD: Life histories of marine invertebrates, systematic review, R and reproducibility.\n2009–2010 | Teaching assistant, Universidad Austral de Chile, Chile. BSc: Animal Biology, more than 30 students."
   },
   {
-    "objectID": "teaching.html#workshops",
-    "href": "teaching.html#workshops",
-    "title": "Teaching",
+    "objectID": "teaching.html#teaching",
+    "href": "teaching.html#teaching",
+    "title": "Félix P. Leiva",
     "section": "",
-    "text": "XXXXX · year (1-day workshop, ~XX participants)\nA hands-on workshop showing ECR how to structure a research project so that any collaborator (or future-them) can rerun the entire analysis from raw data to figures with one command.\nTopics covered\n\nProject layout: data/raw, data/processed, R/, outputs/, manuscript/\nPinning package versions with renv\nNumbered analysis scripts and the “no magic numbers” rule\nBuilding manuscripts and supplementary materials with Quarto\nPushing to GitHub and archiving with Zenodo for a citable DOI\n\nMaterials — github.com/felixpleiva/Template_for_publications\n\nSlides Repo"
-  },
-  {
-    "objectID": "teaching.html#courses",
-    "href": "teaching.html#courses",
-    "title": "Teaching",
-    "section": "Courses",
-    "text": "Courses\n\n2024 – 2025 — Guest lecturer, Animal Ecophysiology (BSc), XXXXX.\n2014 – 2017 — Lecturer, Marine Biology and Animal Physiology, Universidad de los Lagos (Puerto Montt, Chile)."
+    "text": "2025–present | Coordinator, Radboud University, the Netherlands. MSc: Orientation in Biology and Environmental Sciences, over 40 students.\n2022 | Guest lecturer, Radboud University, the Netherlands. MSc: Adaptation Physiology, over 20 students.\n2020 | Guest lecturer and tutor, Universidad de Los Lagos, Chile. PhD: Life histories of marine invertebrates, systematic review, R and reproducibility.\n2009–2010 | Teaching assistant, Universidad Austral de Chile, Chile. BSc: Animal Biology, more than 30 students."
   },
   {
     "objectID": "teaching.html#supervision",
@@ -35,32 +28,25 @@
     "text": "A central thread in my work is understanding how body size shapes physiological organisation across species, and how these relationships can improve predictions of internal chemical exposure. Since 2025, I have been a postdoctoral researcher in the Department of Environmental Science at Radboud University, the Netherlands. I work on The Power of Size, an ERC Advanced Grant project led by Prof. A. Jan Hendriks.\n\n\n\n\n\nA key part of my work is developing an open organ-size database to provide anatomical parameters for PBK models. Through this resource, I aim to connect comparative physiology with toxicokinetic modelling and improve exposure predictions for species with limited experimental data."
   },
   {
-    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120746865726d6f6d657465722d68616c66203e7d7d-thermal-tolerance-and-the-limits-of-life",
-    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120746865726d6f6d657465722d68616c66203e7d7d-thermal-tolerance-and-the-limits-of-life",
+    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612072756c6572203e7d7d-the-power-of-size-scaling-of-organs",
+    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612072756c6572203e7d7d-the-power-of-size-scaling-of-organs",
     "title": "Projects",
     "section": "",
-    "text": "A central thread in my work is understanding what sets the upper thermal limits of ectotherms and how those limits scale with body size, cell size, and genome size. By combining experiments on fishes, fruit flies, and crustaceans with comparative analyses across hundreds of species, I try to find the rules that link physiology to biogeography.\nI am currently particularly interested in the following questions:\n\nHow does heat tolerance scale with body mass, cell size, and genome size in water- versus air-breathers?\nTo what extent is intraspecific variation in heat tolerance shaped by oxygen and cell size?\nCan thermal death time (TDT) curves predict tolerance to ecologically realistic heat events?\nHow heritable is heat tolerance, and what is its potential to evolve under climate change?\n\n\nRepo: TDT_DGRP_lines Repo: Genetic_variation_TDT"
+    "text": "A central thread in my work is understanding how body size shapes physiological organisation across species, and how these relationships can improve predictions of internal chemical exposure. Since 2025, I have been a postdoctoral researcher in the Department of Environmental Science at Radboud University, the Netherlands. I work on The Power of Size, an ERC Advanced Grant project led by Prof. A. Jan Hendriks.\n\n\n\n\n\nA key part of my work is developing an open organ-size database to provide anatomical parameters for PBK models. Through this resource, I aim to connect comparative physiology with toxicokinetic modelling and improve exposure predictions for species with limited experimental data."
   },
   {
-    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612077696e64203e7d7d-oxygen-body-size-and-hypoxia-tolerance",
-    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612077696e64203e7d7d-oxygen-body-size-and-hypoxia-tolerance",
+    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-databases-for-comparative-approaches",
+    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-databases-for-comparative-approaches",
     "title": "Projects",
-    "section": " Oxygen, body size, and hypoxia tolerance",
-    "text": "Oxygen, body size, and hypoxia tolerance\nOxygen supply and demand are central to how animals cope with warming. Together with collaborators I work on how body size and cell size shape the tolerance of fishes and invertebrates to low oxygen, and how those relationships change with temperature.\nI am currently particularly interested in the following questions:\n\nWhy are large fishes more sensitive to hypoxia than small ones — and is this temperature-dependent?\nWhich oxygen-sensing genes underlie variation in critical oxygen thresholds (Pcrit) across fishes?\nDo early life stages set the hypoxia bottleneck for whole-animal performance?\n\n\nRepo: Hypoxia_tolerance_fishes Repo: Genetic_basis_Pcrit"
+    "section": " Databases for comparative approaches",
+    "text": "Databases for comparative approaches\nComparative approaches lives or dies on the quality of its underlying data. I lead initiatives that pull together physiological measurements to a global scale.\nI am currently particularly interested in the following questions:\n\nHow do metabolic rates of ectotherms shift along temperature, oxygen, and body-size gradients globally?\nDoes erythrocyte size in fishes mirror body-size and oxygen-availability patterns?\nHow can we make these databases reusable, versioned, and citeable for the next generation of researchers?\n\n\nMetaR ErythroCite Organ-size DB"
   },
   {
-    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-open-databases-for-macrophysiology",
-    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-open-databases-for-macrophysiology",
+    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736565646c696e67203e7d7d-independent-research-directions",
+    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736565646c696e67203e7d7d-independent-research-directions",
     "title": "Projects",
-    "section": " Open databases for macrophysiology",
-    "text": "Open databases for macrophysiology\nMacrophysiology lives or dies on the quality of its underlying data. I lead two open, community-oriented databases that pull together physiological measurements at scales no single lab could achieve.\nI am currently particularly interested in the following questions:\n\nHow do metabolic rates of ectotherms shift along temperature, oxygen, and body-size gradients globally?\nDoes erythrocyte size in fishes mirror body-size and oxygen-availability patterns?\nHow can we make these databases reusable, versioned, and citeable for the next generation of researchers?\n\n\nMetaR — metabolic rates ErythroCite — RBC sizes Organ-size DB"
-  },
-  {
-    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636f64652d6272616e6368203e7d7d-reproducible-workflows-for-physiology",
-    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636f64652d6272616e6368203e7d7d-reproducible-workflows-for-physiology",
-    "title": "Projects",
-    "section": " Reproducible workflows for physiology",
-    "text": "Reproducible workflows for physiology\nEvery paper I lead ships with a public, reproducible repository — raw data, R code, and the figures that made it into the manuscript. I’m slowly building tools and templates around this practice so that the next student or collaborator can rerun an analysis end-to-end with one command.\nI am currently particularly interested in the following questions:\n\nWhat is the minimum scaffold a physiology paper needs to be truly reproducible?\nWhich Quarto + Positron + targets patterns are robust enough to teach in a one-week workshop?\nHow do we make data publication as low-friction as preprint posting?\n\n\nTemplate_for_publications ordenaR All paper repos"
+    "section": " Independent research directions",
+    "text": "Independent research directions\nAlongside my main research, I am developing independent projects that build on the comparative databases described above. These are long-term interests that I pursue in my spare time, so progress is necessarily gradual. I hope to develop them more fully once I secure a permanent research position, with greater continuity and more opportunities for collaboration.\n\nLinking cell size and genome size\nBuilding on ErythroCite, I aim to investigate how erythrocyte size scales with genome size and body size in fishes. I am particularly interested in whether these relationships follow common patterns across lineages or vary with ecological and evolutionary context.\n\n\n\n\n\n\n\nThe consequences of cell-volume evolution\nA broader ambition is to understand the physiological consequences of evolutionary changes in cell volume across vertebrates, specifically, with shifts in cell number and oxygen transport."
   },
   {
     "objectID": "index.html",
@@ -88,7 +74,14 @@
     "href": "blog.html",
     "title": "Blog",
     "section": "",
-    "text": "Notes on R, Bayesian thermal-tolerance models, and the occasional reproducibility rant. Most posts are written in Quarto from real R code that you can copy and adapt.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nBlog\n\n\nNotes on research, data analysis, and useful tools.\n\n\n\n\n1 min\n\n\n\n\nNo matching items"
+    "text": "I am putting together a collection of notes, examples, and resources from my research.\nI plan to share practical tips on working with data, fitting models, making figures, and using tools such as R, Quarto, and Positron. Some posts will focus on questions from my own field, while others may be useful to researchers working in different areas.\nThis section is still under construction. I will add posts as time allows."
+  },
+  {
+    "objectID": "blog.html#under-construction",
+    "href": "blog.html#under-construction",
+    "title": "Blog",
+    "section": "",
+    "text": "I am putting together a collection of notes, examples, and resources from my research.\nI plan to share practical tips on working with data, fitting models, making figures, and using tools such as R, Quarto, and Positron. Some posts will focus on questions from my own field, while others may be useful to researchers working in different areas.\nThis section is still under construction. I will add posts as time allows."
   },
   {
     "objectID": "cv.html",
@@ -105,39 +98,11 @@
     "text": "I am putting together a collection of notes, examples, and resources from my research.\nI plan to share practical tips on working with data, fitting models, making figures, and using tools such Quarto and Positron. Some posts will focus on questions from my own field, while others may be useful to researchers working in different areas.\nThis section is still under construction. I will add posts as time allows."
   },
   {
-    "objectID": "posts/2026-04-tdt-curves-brms/index.html#the-packages-i-use",
-    "href": "posts/2026-04-tdt-curves-brms/index.html#the-packages-i-use",
-    "title": "Fitting thermal death time (TDT) curves with brms",
-    "section": "The packages I use",
-    "text": "The packages I use\n#| label: setup\nlibrary(tidyverse)   # dplyr, tidyr, ggplot2\nlibrary(brms)        # bayesian regression\nlibrary(tidybayes)   # tidy posteriors\nlibrary(ggdist)      # nice uncertainty geoms\ntheme_set(theme_minimal(base_size = 13))"
-  },
-  {
-    "objectID": "posts/2026-04-tdt-curves-brms/index.html#a-small-simulated-dataset",
-    "href": "posts/2026-04-tdt-curves-brms/index.html#a-small-simulated-dataset",
-    "title": "Fitting thermal death time (TDT) curves with brms",
-    "section": "A small simulated dataset",
-    "text": "A small simulated dataset\nThe TDT model assumes survival time scales log-linearly with temperature:\n\\[\n\\log_{10}(t_{\\text{lethal}}) = \\alpha - z \\cdot T\n\\]\nwhere \\(z\\) (the thermal sensitivity) is the slope and \\(\\alpha\\) is the intercept. To make the post self-contained, let’s simulate ten flies measured at five temperatures.\n#| label: simulate\nset.seed(2026)\n\ntdt_sim &lt;- expand_grid(\n  temperature = c(36, 37, 38, 39, 40),\n  replicate   = 1:10\n) |&gt;\n  mutate(\n    log10_time = 4.6 - 0.18 * temperature + rnorm(n(), 0, 0.08),\n    time_min   = 10^log10_time\n  )\n\nhead(tdt_sim)"
-  },
-  {
-    "objectID": "posts/2026-04-tdt-curves-brms/index.html#fit-a-bayesian-linear-model",
-    "href": "posts/2026-04-tdt-curves-brms/index.html#fit-a-bayesian-linear-model",
-    "title": "Fitting thermal death time (TDT) curves with brms",
-    "section": "Fit a Bayesian linear model",
-    "text": "Fit a Bayesian linear model\nbrms is a thin, expressive wrapper around Stan. For a TDT curve I almost always start with a simple Gaussian model on log10_time, with weakly informative priors on the intercept and slope.\n#| label: fit\nfit &lt;- brm(\n  log10_time ~ temperature,\n  data    = tdt_sim,\n  family  = gaussian(),\n  prior   = c(\n    prior(normal(4, 1),    class = \"Intercept\"),\n    prior(normal(-0.2, 0.1), class = \"b\"),\n    prior(exponential(5), class = \"sigma\")\n  ),\n  chains  = 4,\n  iter    = 2000,\n  cores   = 4,\n  refresh = 0\n)\n\nsummary(fit)"
-  },
-  {
-    "objectID": "posts/2026-04-tdt-curves-brms/index.html#pull-out-the-posterior-and-plot",
-    "href": "posts/2026-04-tdt-curves-brms/index.html#pull-out-the-posterior-and-plot",
-    "title": "Fitting thermal death time (TDT) curves with brms",
-    "section": "Pull out the posterior and plot",
-    "text": "Pull out the posterior and plot\ntidybayes::add_epred_draws() gives you posterior predictions for any new grid of temperatures, in long format ready for ggplot2.\n#| label: plot\n#| fig-cap: \"TDT curve fitted with brms. The thick line is the posterior median; the band is the 95% credible interval.\"\nnew_temp &lt;- tibble(temperature = seq(35.5, 40.5, length.out = 100))\n\npost_pred &lt;- new_temp |&gt;\n  add_epred_draws(fit, ndraws = 500)\n\nggplot(post_pred, aes(x = temperature, y = .epred)) +\n  stat_lineribbon(.width = c(0.5, 0.8, 0.95),\n                  alpha = 0.5, fill = \"#5f7d63\") +\n  geom_point(\n    data = tdt_sim,\n    aes(y = log10_time),\n    inherit.aes = FALSE,\n    alpha = 0.6, colour = \"#3e5642\", size = 2\n  ) +\n  scale_fill_brewer(palette = \"Greens\", guide = \"none\") +\n  labs(\n    x = \"Temperature (°C)\",\n    y = expression(log[10]~lethal~time~(min)),\n    title = \"Thermal death time (TDT) curve\",\n    subtitle = \"Simulated *Drosophila* heat-tolerance data\"\n  )"
-  },
-  {
-    "objectID": "posts/2026-04-tdt-curves-brms/index.html#why-a-bayesian-model",
-    "href": "posts/2026-04-tdt-curves-brms/index.html#why-a-bayesian-model",
-    "title": "Fitting thermal death time (TDT) curves with brms",
-    "section": "Why a Bayesian model?",
-    "text": "Why a Bayesian model?\nFor TDT curves specifically I find Bayesian fits useful for three reasons:\n\nHonest uncertainty in derived quantities. The thermal sensitivity \\(z\\), the Critical Thermal Maximum at one minute (CTmax₁), or the projected survival at 41 °C are all functions of the model parameters. With posterior draws, propagating that uncertainty to any derived quantity is just mutate().\nNatural multilevel extensions. Once you have replicates from different lines, populations, or species, you can extend the model to log10_time ~ temperature + (temperature | line) and the syntax barely changes.\nPriors as documentation. The priors above are weak but not flat — they encode what we already know from decades of TDT data. That alone makes the model easier to defend in review.\n\nIf you are new to brms, Solomon Kurz’s Statistical Rethinking with brms translation is an excellent companion. For a more macrophysiology-flavoured walkthrough, check the supplementary materials of Rezende et al. (2014) — the paper that introduced TDT to the ectotherm thermal-tolerance literature."
+    "objectID": "posts/2026-04-tdt-curves-brms/index.html#under-construction",
+    "href": "posts/2026-04-tdt-curves-brms/index.html#under-construction",
+    "title": "Blog",
+    "section": "",
+    "text": "I am putting together a collection of notes, examples, and resources from my research.\nI plan to share practical tips on working with data, fitting models, making figures, and using tools such Quarto and Positron. Some posts will focus on questions from my own field, while others may be useful to researchers working in different areas.\nThis section is still under construction. I will add posts as time allows."
   },
   {
     "objectID": "publications.html",
@@ -208,110 +173,5 @@
     "title": "Publications",
     "section": "",
     "text": "Leiva FP, Garcés C, Verberk WCEP, Care M, Paschke K & Gebauer P (2018). Differences in the respiratory response to temperature and hypoxia across four life-stages of the intertidal porcelain crab Petrolisthes laevigatus. Marine Biology, 165, 146.\n\nCode Data\n\n\n\n Leiva FP, Niklitschek EJ, Paschke K, Gebauer P & Urbina MA (2016). Tide-related biological rhythm in the oxygen consumption rate of ghost shrimp Neotrypaea uncinata. Journal of Experimental Biology, 219, 1957–1960.\n\nCode Data\n\n\n\n Leiva FP, Urbina MA, Cumillaf JP, Gebauer P & Paschke K (2015). Physiological responses of the ghost shrimp Neotrypaea uncinata to oxygen availability and recovery after severe environmental hypoxia. Comparative Biochemistry and Physiology Part A: Molecular & Integrative Physiology,189, 30–37.\n\nCode Data"
-  },
-  {
-    "objectID": "teaching.html#teaching",
-    "href": "teaching.html#teaching",
-    "title": "Félix P. Leiva",
-    "section": "",
-    "text": "2025–present | Coordinator, Radboud University, the Netherlands. MSc: Orientation in Biology and Environmental Sciences, over 40 students.\n2022 | Guest lecturer, Radboud University, the Netherlands. MSc: Adaptation Physiology, over 20 students.\n2020 | Guest lecturer and tutor, Universidad de Los Lagos, Chile. PhD: Life histories of marine invertebrates, systematic review, R and reproducibility.\n2009–2010 | Teaching assistant, Universidad Austral de Chile, Chile. BSc: Animal Biology, more than 30 students."
-  },
-  {
-    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612072756c6572203e7d7d-the-power-of-size-scaling-physiology-across-species",
-    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612072756c6572203e7d7d-the-power-of-size-scaling-physiology-across-species",
-    "title": "Projects",
-    "section": "",
-    "text": "A central thread in my work is understanding how body size shapes physiological organisation across species, and how these relationships can improve predictions of internal chemical exposure.\nSince 2025, I have been a postdoctoral researcher in the Department of Environmental Science at Radboud University, the Netherlands. I work on The Power of Size, an ERC Advanced Grant project led by Prof. A. Jan Hendriks.\nA key part of my work is developing an open organ-size database to provide anatomical parameters for PBK models. Through this resource, I aim to connect comparative physiology with toxicokinetic modelling and improve exposure predictions for species with limited experimental data."
-  },
-  {
-    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612072756c6572203e7d7d-the-power-of-size-scaling-of-organs",
-    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612072756c6572203e7d7d-the-power-of-size-scaling-of-organs",
-    "title": "Projects",
-    "section": "",
-    "text": "A central thread in my work is understanding how body size shapes physiological organisation across species, and how these relationships can improve predictions of internal chemical exposure. Since 2025, I have been a postdoctoral researcher in the Department of Environmental Science at Radboud University, the Netherlands. I work on The Power of Size, an ERC Advanced Grant project led by Prof. A. Jan Hendriks.\n\n\n\n\n\nA key part of my work is developing an open organ-size database to provide anatomical parameters for PBK models. Through this resource, I aim to connect comparative physiology with toxicokinetic modelling and improve exposure predictions for species with limited experimental data."
-  },
-  {
-    "objectID": "projects.html#open-figure-as-pdf",
-    "href": "projects.html#open-figure-as-pdf",
-    "title": "Projects",
-    "section": "Open figure as PDF",
-    "text": "Open figure as PDF"
-  },
-  {
-    "objectID": "projects.html#see-organ-coverage",
-    "href": "projects.html#see-organ-coverage",
-    "title": "Projects",
-    "section": "See organ coverage",
-    "text": "See organ coverage"
-  },
-  {
-    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-open-databases-for-comparative-approaches",
-    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-open-databases-for-comparative-approaches",
-    "title": "Projects",
-    "section": " Open databases for comparative approaches",
-    "text": "Open databases for comparative approaches\nComparatve approches lives or dies on the quality of its underlying data. I lead other iniciatives that pull together physiological measurements to a global scale.\nI am currently particularly interested in the following questions:\n\nHow do metabolic rates of ectotherms shift along temperature, oxygen, and body-size gradients globally?\nDoes erythrocyte size in fishes mirror body-size and oxygen-availability patterns?\nHow can we make these databases reusable, versioned, and citeable for the next generation of researchers?\n\n\nMetaR ErythroCite Organ-size DB"
-  },
-  {
-    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-databases-for-comparative-approaches",
-    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-databases-for-comparative-approaches",
-    "title": "Projects",
-    "section": " Databases for comparative approaches",
-    "text": "Databases for comparative approaches\nComparative approaches lives or dies on the quality of its underlying data. I lead initiatives that pull together physiological measurements to a global scale.\nI am currently particularly interested in the following questions:\n\nHow do metabolic rates of ectotherms shift along temperature, oxygen, and body-size gradients globally?\nDoes erythrocyte size in fishes mirror body-size and oxygen-availability patterns?\nHow can we make these databases reusable, versioned, and citeable for the next generation of researchers?\n\n\nMetaR ErythroCite Organ-size DB"
-  },
-  {
-    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736565646c696e67203e7d7d-independent-research-directions",
-    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736565646c696e67203e7d7d-independent-research-directions",
-    "title": "Projects",
-    "section": " Independent research directions",
-    "text": "Independent research directions\nAlongside my main research, I am developing independent projects that build on the comparative databases described above. These are long-term interests that I pursue in my spare time, so progress is necessarily gradual. I hope to develop them more fully once I secure a permanent research position, with greater continuity and more opportunities for collaboration.\n\nLinking cell size and genome size\nBuilding on ErythroCite, I aim to investigate how erythrocyte size scales with genome size and body size in fishes. I am particularly interested in whether these relationships follow common patterns across lineages or vary with ecological and evolutionary context. The main question is How closely does erythrocyte size track genome size across fishes?\n\n\n\n\n\n\n\nThe consequences of cell-volume evolution\nA broader ambition is to understand the physiological consequences of evolutionary changes in cell volume across vertebrates, specifically, Are evolutionary changes in cell volume associated with shifts in cell number and oxygen transport?"
-  },
-  {
-    "objectID": "posts/2026-04-tdt-curves-brms/index.html#load-the-packages",
-    "href": "posts/2026-04-tdt-curves-brms/index.html#load-the-packages",
-    "title": "Fitting thermal death time (TDT) curves with brms",
-    "section": "Load the packages",
-    "text": "Load the packages\nI use tidyverse to organise the data and make the plot, brms to fit the model, and tidybayes to get predictions.\n#| label: setup\n\nlibrary(tidyverse)\nlibrary(brms)\nlibrary(tidybayes)\n\ntheme_set(theme_minimal(base_size = 13))"
-  },
-  {
-    "objectID": "posts/2026-04-tdt-curves-brms/index.html#create-example-data",
-    "href": "posts/2026-04-tdt-curves-brms/index.html#create-example-data",
-    "title": "Fitting thermal death time (TDT) curves with brms",
-    "section": "Create example data",
-    "text": "Create example data\nFor this example, I use a straight-line relationship between temperature and log-transformed survival time:\n\\[\n\\log_{10}(t) = \\alpha + \\beta(T - 38)\n\\]\nHere:\n\n\\(t\\) is survival time in minutes.\n\\(T\\) is temperature in °C.\n\\(\\alpha\\) is the expected log-transformed survival time at 38 °C.\n\\(\\beta\\) is the slope: how much log-transformed survival time changes for each 1 °C increase.\n\nA negative slope means shorter survival times at higher temperatures.\nI simulate 10 individuals at each of five temperatures, giving 50 observations. Subtracting 38 makes the intercept easier to interpret.\n#| label: simulate\nset.seed(6955)\n\ntdt_sim &lt;- expand_grid(\n  temperature = c(36, 37, 38, 39, 40),\n  replicate = 1:10\n) |&gt;\n  mutate(\n    temp_c = temperature - 38,\n    log10_time = 1 - 0.18 * temp_c + rnorm(n(), 0, 0.08),\n    time_min = 10^log10_time\n  )\n\nhead(tdt_sim)\nIn this example, the expected survival time at 38 °C is 10 minutes because \\(\\log_{10}(10) = 1\\). I add random variation so that individuals at the same temperature have different survival times."
-  },
-  {
-    "objectID": "posts/2026-04-tdt-curves-brms/index.html#fit-the-model",
-    "href": "posts/2026-04-tdt-curves-brms/index.html#fit-the-model",
-    "title": "Fitting thermal death time (TDT) curves with brms",
-    "section": "Fit the model",
-    "text": "Fit the model\nI fit a linear model using log10_time as the response and centred temperature (temp_c) as the predictor.\nThe priors describe the values I consider plausible before fitting the model. These priors are chosen for this simulated example; they are not a general recommendation for all TDT datasets.\n#| label: fit\n\nfit &lt;- brm(\n  log10_time ~ temp_c,\n  data = tdt_sim,\n  family = gaussian(),\n  prior = c(\n    prior(normal(1, 0.5), class = \"Intercept\"),\n    prior(normal(-0.2, 0.1), class = \"b\", coef = \"temp_c\"),\n    prior(exponential(5), class = \"sigma\")\n  ),\n  chains = 4,\n  iter = 2000,\n  cores = 4,\n  seed = 2026,\n  refresh = 0\n)\n\nsummary(fit)\nThe model estimates the intercept, the slope, and the variation around the fitted line.\nBefore interpreting a model fitted to real data, check the sampling diagnostics and whether the model describes the observations well. These commands are useful starting points:\n#| label: checks\n\nplot(fit)\npp_check(fit)"
-  },
-  {
-    "objectID": "posts/2026-04-tdt-curves-brms/index.html#plot-the-fitted-relationship",
-    "href": "posts/2026-04-tdt-curves-brms/index.html#plot-the-fitted-relationship",
-    "title": "Fitting thermal death time (TDT) curves with brms",
-    "section": "Plot the fitted relationship",
-    "text": "Plot the fitted relationship\nNext, I create a sequence of temperatures across the range used in the example.\nFor each temperature, add_epred_draws() returns draws of the expected log-transformed survival time. These draws let me plot the fitted line and its uncertainty.\n#| label: predictions\n\nnew_temp &lt;- tibble(\n  temperature = seq(36, 40, length.out = 100)\n) |&gt;\n  mutate(temp_c = temperature - 38)\n\npost_pred &lt;- new_temp |&gt;\n  add_epred_draws(fit, ndraws = 500)\nI then plot the observations, the fitted line, and a 95% credible interval.\n#| label: plot\n#| fig-cap: \"TDT relationship fitted to simulated data. Points show individual observations. The line shows the posterior median, and the shaded area shows the 95% credible interval for the expected log-transformed survival time.\"\n\nggplot(post_pred, aes(x = temperature, y = .epred)) +\n  stat_lineribbon(\n    .width = 0.95,\n    fill = \"#5f7d63\",\n    colour = \"#3e5642\",\n    alpha = 0.3\n  ) +\n  geom_point(\n    data = tdt_sim,\n    aes(x = temperature, y = log10_time),\n    inherit.aes = FALSE,\n    alpha = 0.6,\n    colour = \"#3e5642\",\n    size = 2\n  ) +\n  labs(\n    x = \"Temperature (°C)\",\n    y = expression(log~\"survival time (min)\"),[3]\n    title = \"Thermal death time relationship\",\n    subtitle = \"Simulated data\"\n  )\nThe shaded area shows uncertainty in the fitted relationship. It does not show the range in which 95% of individual survival times are expected to fall.\nThe relationship appears as a straight line because survival time is plotted on a log scale."
-  },
-  {
-    "objectID": "posts/2026-04-tdt-curves-brms/index.html#why-use-a-bayesian-model",
-    "href": "posts/2026-04-tdt-curves-brms/index.html#why-use-a-bayesian-model",
-    "title": "Fitting thermal death time (TDT) curves with brms",
-    "section": "Why use a Bayesian model?",
-    "text": "Why use a Bayesian model?\nFor this type of analysis, I find Bayesian models useful for three main reasons:\n\nThey provide estimates and uncertainty for the slope and fitted survival times.\nThey make it easier to carry uncertainty through later calculations, such as estimating the temperature associated with a given survival time.\nThey can be extended to compare lines, populations, or species within the same model.\n\nFor example, if the data include several fly lines, I could allow each line to have its own intercept and slope:\nlog10_time ~ temp_c + (temp_c | line)\nThis would require a dataset with a line column and enough observations to estimate these differences."
-  },
-  {
-    "objectID": "posts/2026-04-tdt-curves-brms/index.html#further-reading",
-    "href": "posts/2026-04-tdt-curves-brms/index.html#further-reading",
-    "title": "Fitting thermal death time (TDT) curves with brms",
-    "section": "Further reading",
-    "text": "Further reading\nFor more examples of Bayesian models in R, see Solomon Kurz’s Statistical rethinking with brms, ggplot2, and the tidyverse.\nFor background on temperature and exposure time in heat-tolerance studies, see Rezende et al. (2014) and Chapter 5 of Tang et al., 2007"
-  },
-  {
-    "objectID": "posts/2026-04-tdt-curves-brms/index.html#under-construction",
-    "href": "posts/2026-04-tdt-curves-brms/index.html#under-construction",
-    "title": "Blog",
-    "section": "",
-    "text": "I am putting together a collection of notes, examples, and resources from my research.\nI plan to share practical tips on working with data, fitting models, making figures, and using tools such Quarto and Positron. Some posts will focus on questions from my own field, while others may be useful to researchers working in different areas.\nThis section is still under construction. I will add posts as time allows."
   }
 ]
