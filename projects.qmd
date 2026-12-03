@@ -39,12 +39,12 @@ Alongside my main research, I am developing independent projects that build on t
 
 ### Linking cell size and genome size
 
-Building on *ErythroCite*, I aim to investigate how erythrocyte size scales with genome size and body size in fishes. I am particularly interested in whether these relationships follow common patterns across lineages or vary with ecological and evolutionary context. The main question is *How closely does erythrocyte size track genome size across fishes?*
+Building on *ErythroCite*, I aim to investigate how erythrocyte size scales with genome size and body size in fishes. I am particularly interested in whether these relationships follow common patterns across lineages or vary with ecological and evolutionary context.
 
 ![](images/genome-scaling.png){width=70% fig-align="center"}
 
 ### The consequences of cell-volume evolution
 
-A broader ambition is to understand the physiological consequences of evolutionary changes in cell volume across vertebrates, specifically, *Are evolutionary changes in cell volume associated with shifts in cell number and oxygen transport?*
+A broader ambition is to understand the physiological consequences of evolutionary changes in cell volume across vertebrates, specifically, with shifts in cell number and oxygen transport.
 
 ![](images/rbc-variation.png){width=60% fig-align="center"}
