@@ -1,25 +1,15 @@
 ---
 title: "Projects"
 pagetitle: "Projects — Félix P. Leiva"
-description: "Active research themes and open databases."
+description: "Active research themes."
 toc: false
 ---
 
-## {{< fa thermometer-half >}} Thermal tolerance and the limits of life
+## {{< fa ruler >}} The Power of Size: scaling of organs
 
-A central thread in my work is **understanding what sets the upper thermal limits of ectotherms** and how those limits scale with body size, cell size, and genome size. By combining experiments on fishes, fruit flies, and crustaceans with comparative analyses across hundreds of species, I try to find the rules that link physiology to biogeography.
-
-I am currently particularly interested in the following questions:
-
-1. *How does heat tolerance scale with body mass, cell size, and genome size in water- versus air-breathers?*
-2. *To what extent is intraspecific variation in heat tolerance shaped by oxygen and cell size?*
-3. *Can thermal death time (TDT) curves predict tolerance to ecologically realistic heat events?*
-4. *How heritable is heat tolerance, and what is its potential to evolve under climate change?*
-
-::: {.proj-buttons}
-[Repo: TDT_DGRP_lines](https://github.com/felixpleiva/TDT_DGRP_lines){.proj-btn}
-[Repo: Genetic_variation_TDT](https://github.com/felixpleiva/Genetic_variation_TDT){.proj-btn}
-:::
+A central thread in my work is understanding how body size shapes physiological organisation across species, and how these relationships can improve predictions of internal chemical exposure.Since 2025, I have been a postdoctoral researcher in the Department of Environmental Science at Radboud University, the Netherlands. I work on [The Power of Size](https://www.ru.nl/en/research/research-projects/the-power-of-size), an ERC Advanced Grant project led by Prof. A. Jan Hendriks.
+![](images/organ-tree.png){width=100% fig-align="center" fig-alt="Organ coverage"}
+A key part of my work is developing an open organ-size database to provide anatomical parameters for PBK models. Through this resource, I aim to connect comparative physiology with toxicokinetic modelling and improve exposure predictions for species with limited experimental data.
 
 ---
 
@@ -37,22 +27,4 @@ I am currently particularly interested in the following questions:
 [MetaR — metabolic rates](https://github.com/felixpleiva/MetaR){.proj-btn}
 [ErythroCite — RBC sizes](https://github.com/felixpleiva/ErythroCite){.proj-btn}
 [Organ-size DB](https://github.com/felixpleiva/organ_size_DB){.proj-btn}
-:::
-
----
-
-## {{< fa code-branch >}} Reproducible workflows for physiology
-
-Every paper I lead ships with a public, reproducible repository — raw data, R code, and the figures that made it into the manuscript. I'm slowly building tools and templates around this practice so that the next student or collaborator can rerun an analysis end-to-end with one command.
-
-I am currently particularly interested in the following questions:
-
-1. *What is the minimum scaffold a physiology paper needs to be truly reproducible?*
-2. *Which Quarto + `Positron` + `targets` patterns are robust enough to teach in a one-week workshop?*
-3. *How do we make data publication as low-friction as preprint posting?*
-
-::: {.proj-buttons}
-[Template_for_publications](https://github.com/felixpleiva/Template_for_publications){.proj-btn}
-[ordenaR](https://github.com/felixpleiva/ordenaR){.proj-btn}
-[All paper repos](https://github.com/felixpleiva){.proj-btn}
 :::

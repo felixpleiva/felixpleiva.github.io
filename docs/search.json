@@ -32,7 +32,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "A central thread in my work is understanding what sets the upper thermal limits of ectotherms and how those limits scale with body size, cell size, and genome size. By combining experiments on fishes, fruit flies, and crustaceans with comparative analyses across hundreds of species, I try to find the rules that link physiology to biogeography.\nI am currently particularly interested in the following questions:\n\nHow does heat tolerance scale with body mass, cell size, and genome size in water- versus air-breathers?\nTo what extent is intraspecific variation in heat tolerance shaped by oxygen and cell size?\nCan thermal death time (TDT) curves predict tolerance to ecologically realistic heat events?\nHow heritable is heat tolerance, and what is its potential to evolve under climate change?\n\n\nRepo: TDT_DGRP_lines Repo: Genetic_variation_TDT"
+    "text": "A central thread in my work is understanding how body size shapes physiological organisation across species, and how these relationships can improve predictions of internal chemical exposure.Since 2025, I have been a postdoctoral researcher in the Department of Environmental Science at Radboud University, the Netherlands. I work on The Power of Size, an ERC Advanced Grant project led by Prof. A. Jan Hendriks.  A key part of my work is developing an open organ-size database to provide anatomical parameters for PBK models. Through this resource, I aim to connect comparative physiology with toxicokinetic modelling and improve exposure predictions for species with limited experimental data."
   },
   {
     "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120746865726d6f6d657465722d68616c66203e7d7d-thermal-tolerance-and-the-limits-of-life",
@@ -215,5 +215,33 @@
     "title": "Félix P. Leiva",
     "section": "",
     "text": "2025–present | Coordinator, Radboud University, the Netherlands. MSc: Orientation in Biology and Environmental Sciences, over 40 students.\n2022 | Guest lecturer, Radboud University, the Netherlands. MSc: Adaptation Physiology, over 20 students.\n2020 | Guest lecturer and tutor, Universidad de Los Lagos, Chile. PhD: Life histories of marine invertebrates, systematic review, R and reproducibility.\n2009–2010 | Teaching assistant, Universidad Austral de Chile, Chile. BSc: Animal Biology, more than 30 students."
+  },
+  {
+    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612072756c6572203e7d7d-the-power-of-size-scaling-physiology-across-species",
+    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612072756c6572203e7d7d-the-power-of-size-scaling-physiology-across-species",
+    "title": "Projects",
+    "section": "",
+    "text": "A central thread in my work is understanding how body size shapes physiological organisation across species, and how these relationships can improve predictions of internal chemical exposure.\nSince 2025, I have been a postdoctoral researcher in the Department of Environmental Science at Radboud University, the Netherlands. I work on The Power of Size, an ERC Advanced Grant project led by Prof. A. Jan Hendriks.\nA key part of my work is developing an open organ-size database to provide anatomical parameters for PBK models. Through this resource, I aim to connect comparative physiology with toxicokinetic modelling and improve exposure predictions for species with limited experimental data."
+  },
+  {
+    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612072756c6572203e7d7d-the-power-of-size-scaling-of-organs",
+    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612072756c6572203e7d7d-the-power-of-size-scaling-of-organs",
+    "title": "Projects",
+    "section": "",
+    "text": "A central thread in my work is understanding how body size shapes physiological organisation across species, and how these relationships can improve predictions of internal chemical exposure.Since 2025, I have been a postdoctoral researcher in the Department of Environmental Science at Radboud University, the Netherlands. I work on The Power of Size, an ERC Advanced Grant project led by Prof. A. Jan Hendriks.  A key part of my work is developing an open organ-size database to provide anatomical parameters for PBK models. Through this resource, I aim to connect comparative physiology with toxicokinetic modelling and improve exposure predictions for species with limited experimental data."
+  },
+  {
+    "objectID": "projects.html#open-figure-as-pdf",
+    "href": "projects.html#open-figure-as-pdf",
+    "title": "Projects",
+    "section": "Open figure as PDF",
+    "text": "Open figure as PDF"
+  },
+  {
+    "objectID": "projects.html#see-organ-coverage",
+    "href": "projects.html#see-organ-coverage",
+    "title": "Projects",
+    "section": "See organ coverage",
+    "text": "See organ coverage"
   }
 ]
