@@ -57,9 +57,9 @@ My research primarily focuses on **macrophysiology**, complemented by elements o
 ## Education
 
 ::: timeline
--   {{< fa graduation-cap >}} **PhD in Science**, 2022 <br> *Radboud University, the Netherlands*
--   {{< fa graduation-cap >}} **Aquaculture Engineer**, 2011 <br> *Universidad Austral de Chile, Chile*
--   {{< fa graduation-cap >}} **Bachelor in Science and Technology**, 2007 <br> *Universidad Austral de Chile, Chile*
+- {{< fa graduation-cap >}} **PhD in Science**, 2022 <br> *Radboud University, the Netherlands*
+- {{< fa graduation-cap >}} **Aquaculture Engineer**, 2011 <br> *Universidad Austral de Chile, Chile*
+- {{< fa graduation-cap >}} **Bachelor in Science and Technology**, 2007 <br> *Universidad Austral de Chile, Chile*
 :::
 ::::
 ::::::

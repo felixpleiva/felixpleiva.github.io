@@ -1,11 +1,23 @@
 ---
 title: "Teaching"
 pagetitle: "Teaching — Félix P. Leiva"
-description: "Courses, supervision, and workshops."
+description: "Courses and supervision"
 toc: true
 toc-location: right
 ---
 
+## Supervision
+
+- **2025** — MSc thesis: *Cell size effects on heat tolerance in Drosophila*. XXXXX. (co-supervisor)
+- **2024** — BSc thesis: *Variation in oxygen tolerance across populations of fruit flies*. Radboud University.
+- **2016 – 2017** — Three BSc theses on crustacean physiology, Universidad de los Lagos.
+
+## Courses
+
+- **2024 – 2025** — Guest lecturer, *Animal Ecophysiology* (BSc), XXXXX.
+- **2014 – 2017** — Lecturer, *Marine Biology* and *Animal Physiology*, Universidad de los Lagos (Puerto Montt, Chile).
+
+<!--
 ## Workshops
 
 ::: {.teach-card}
@@ -33,7 +45,6 @@ A hands-on workshop showing ECR how to structure a research project so that any 
 
 :::
 
-<!--
 Add a new workshop or course by copying the block above:
 
 ::: {.teach-card}
@@ -48,14 +59,4 @@ Short description.
 :::
 -->
 
-## Courses
-
-- **2024 – 2025** — Guest lecturer, *Animal Ecophysiology* (BSc), XXXXX.
-- **2014 – 2017** — Lecturer, *Marine Biology* and *Animal Physiology*, Universidad de los Lagos (Puerto Montt, Chile).
-
-## Supervision
-
-- **2025** — MSc thesis: *Cell size effects on heat tolerance in Drosophila*. XXXXX. (co-supervisor)
-- **2024** — BSc thesis: *Variation in oxygen tolerance across populations of fruit flies*. Radboud University.
-- **2016 – 2017** — Three BSc theses on crustacean physiology, Universidad de los Lagos.
 

@@ -23,23 +23,6 @@ I am currently particularly interested in the following questions:
 
 ---
 
-## {{< fa wind >}} Oxygen, body size, and hypoxia tolerance
-
-Oxygen supply and demand are central to how animals cope with warming. Together with collaborators I work on **how body size and cell size shape the tolerance of fishes and invertebrates to low oxygen**, and how those relationships change with temperature.
-
-I am currently particularly interested in the following questions:
-
-1. *Why are large fishes more sensitive to hypoxia than small ones — and is this temperature-dependent?*
-2. *Which oxygen-sensing genes underlie variation in critical oxygen thresholds (Pcrit) across fishes?*
-3. *Do early life stages set the hypoxia bottleneck for whole-animal performance?*
-
-::: {.proj-buttons}
-[Repo: Hypoxia_tolerance_fishes](https://github.com/felixpleiva/Hypoxia_tolerance_fishes){.proj-btn}
-[Repo: Genetic_basis_Pcrit](https://github.com/felixpleiva/Genetic_basis_Pcrit){.proj-btn}
-:::
-
----
-
 ## {{< fa database >}} Open databases for macrophysiology
 
 Macrophysiology lives or dies on the quality of its underlying data. I lead two open, community-oriented databases that pull together physiological measurements at scales no single lab could achieve.

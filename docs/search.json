@@ -4,7 +4,7 @@
     "href": "teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "XXXXX · year (1-day workshop, ~XX participants)\nA hands-on workshop showing ECR how to structure a research project so that any collaborator (or future-them) can rerun the entire analysis from raw data to figures with one command.\nTopics covered\n\nProject layout: data/raw, data/processed, R/, outputs/, manuscript/\nPinning package versions with renv\nNumbered analysis scripts and the “no magic numbers” rule\nBuilding manuscripts and supplementary materials with Quarto\nPushing to GitHub and archiving with Zenodo for a citable DOI\n\nMaterials — github.com/felixpleiva/Template_for_publications\n\nSlides Repo"
+    "text": "2025 — MSc thesis: Cell size effects on heat tolerance in Drosophila. XXXXX. (co-supervisor)\n2024 — BSc thesis: Variation in oxygen tolerance across populations of fruit flies. Radboud University.\n2016 – 2017 — Three BSc theses on crustacean physiology, Universidad de los Lagos."
   },
   {
     "objectID": "teaching.html#workshops",
@@ -24,8 +24,8 @@
     "objectID": "teaching.html#supervision",
     "href": "teaching.html#supervision",
     "title": "Teaching",
-    "section": "Supervision",
-    "text": "Supervision\n\n2025 — MSc thesis: Cell size effects on heat tolerance in Drosophila. XXXXX. (co-supervisor)\n2024 — BSc thesis: Variation in oxygen tolerance across populations of fruit flies. Radboud University.\n2016 – 2017 — Three BSc theses on crustacean physiology, Universidad de los Lagos."
+    "section": "",
+    "text": "2025 — MSc thesis: Cell size effects on heat tolerance in Drosophila. XXXXX. (co-supervisor)\n2024 — BSc thesis: Variation in oxygen tolerance across populations of fruit flies. Radboud University.\n2016 – 2017 — Three BSc theses on crustacean physiology, Universidad de los Lagos."
   },
   {
     "objectID": "projects.html",
