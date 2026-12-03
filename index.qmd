@@ -1,6 +1,6 @@
 ---
-pagetitle: "Félix P. Leiva — Macrophysiologist"
-description-meta: "Personal website of Félix P. Leiva, postdoctoral researcher in macrophysiology at Radboud University."
+pagetitle: "Félix P. Leiva — Comparative Physiology & Biological Scaling"
+description-meta: "Personal website of Félix P. Leiva, postdoctoral researcher at Radboud University. Research in comparative physiology, biological scaling, and comparative toxicology."
 toc: false
 page-layout: full
 format:
@@ -38,9 +38,10 @@ Postdoctoral Researcher
 ::: hero-right
 # Biography
 
-I am from Chile 🇨🇱, where I grew up as artisanal fisherman, catching Southern hake and other delicious fish. I started working as fisherman when at the age of 12, spending my summer and winter school holidays at sea. Even now, those early days still bring a lump to my throat — a source of great pride and good memories.
+I am from Chile 🇨🇱, where I grew up as an artisanal fisherman, catching Southern hake and other delicious fish. I started fishing at the age of 12, spending my summer and winter school holidays at sea. Even now, those early days still bring a lump to my throat — a source of great pride and good memories.
 
-My research primarily focuses on **macrophysiology**, complemented by elements of experimental **ecophysiology**, though this plays a smaller role in my work nowadays. These approaches enable me to uncover how animals thrive and adapt to ever-changing environmental conditions, across space and time.
+My research combines comparative physiology,  biological scaling and comparative toxicology to understand how animals differ in their structure and function. I am particularly interested in how body size, organ size, cell size, and genome size relate to physiology and environmental tolerance. I use comparative datasets and statistical models to explore these relationships across species.
+
 :::
 :::::::::
 
@@ -48,8 +49,9 @@ My research primarily focuses on **macrophysiology**, complemented by elements o
 ::: col
 ## Interests
 
-{{< fa line-chart >}} Macrophysiology\
-{{< fa expand-arrows-alt >}} Scaling of traits\
+{{< fa line-chart >}} Comparative physiology\
+{{< fa flask >}} Comparative toxicology\
+{{< fa expand-arrows-alt >}} Biological scaling\
 {{< fa project-diagram >}} Open research
 :::
 
