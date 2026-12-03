@@ -85,7 +85,7 @@ ul.task-list li input[type="checkbox"] {
     const options = {
       valueNames: ['listing-date','listing-title','listing-description','listing-categories','listing-image','listing-reading-time',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-title","listing-author","listing-image","listing-description","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -137,19 +137,11 @@ window.Quarto = {
 <link rel="stylesheet" href="assets/styles.css">
 <link rel="alternate" type="application/rss+xml" title="Félix P. Leiva" href="blog.xml" data-external="1"><meta property="og:title" content="Blog — Félix P. Leiva">
 <meta property="og:description" content="Notes on R, Bayesian models, macrophysiology, and reproducible workflows.">
-<meta property="og:image" content="https://felixpleiva.github.io/posts/2026-04-tdt-curves-brms/thumbnail.png">
 <meta property="og:site_name" content="Félix P. Leiva">
-<meta property="og:image:alt" content="Thermal death time curve fitted with brms">
-<meta property="og:image:height" content="784">
-<meta property="og:image:width" content="1264">
 <meta name="twitter:title" content="Blog — Félix P. Leiva">
 <meta name="twitter:description" content="Notes on R, Bayesian models, macrophysiology, and reproducible workflows.">
-<meta name="twitter:image" content="https://felixpleiva.github.io/posts/2026-04-tdt-curves-brms/thumbnail.png">
 <meta name="twitter:creator" content="@felixpleiva">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image:alt" content="Thermal death time curve fitted with brms">
-<meta name="twitter:image-height" content="784">
-<meta name="twitter:image-width" content="1264">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -205,7 +197,7 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(1)</span></div><div class="category" data-category="YmF5ZXNpYW4=">bayesian <span class="quarto-category-count">(1)</span></div><div class="category" data-category="YnJtcw==">brms <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Z2dwbG90Mg==">ggplot2 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dGhlcm1hbC10b2xlcmFuY2U=">thermal-tolerance <span class="quarto-category-count">(1)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
 <main class="content column-page-left" id="quarto-document-content">
 
@@ -246,39 +238,23 @@ window.Quarto = {
     </div>
 </div>
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="UiUyQ2JybXMlMkNnZ3Bsb3QyJTJDdGhlcm1hbC10b2xlcmFuY2UlMkNiYXllc2lhbg==" data-listing-date-sort="1775944800000" data-listing-file-modified-sort="1785831583853" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="649">
+<div class="quarto-post image-right" data-index="0" data-listing-file-modified-sort="1796295015125" data-listing-reading-time-sort="1" data-listing-word-count-sort="67">
 <div class="thumbnail"><a href="./posts/2026-04-tdt-curves-brms/index.html" class="no-external">
 
-<img loading="lazy" src="./posts/2026-04-tdt-curves-brms/thumbnail.png" class="thumbnail-image" style="height: 150px;" alt="Thermal death time curve fitted with brms">
+<div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2026-04-tdt-curves-brms/index.html" class="no-external">Fitting thermal death time (TDT) curves with <code>brms</code></a>
+<a href="./posts/2026-04-tdt-curves-brms/index.html" class="no-external">Blog</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YnJtcw=='); return false;">brms</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z2dwbG90Mg=='); return false;">ggplot2</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dGhlcm1hbC10b2xlcmFuY2U='); return false;">thermal-tolerance</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YmF5ZXNpYW4='); return false;">bayesian</div>
-
-</div>
 <div class="delink listing-description"><a href="./posts/2026-04-tdt-curves-brms/index.html" class="no-external">
-<p>A worked example of how I fit and visualise TDT curves in R using brms — from raw survival times to a clean ggplot2 figure with credible intervals.</p>
+<p>Notes on research, data analysis, and useful tools.</p>
 </a></div>
 </div>
 <div class="metadata">
 <a href="./posts/2026-04-tdt-curves-brms/index.html" class="no-external">
-<div class="listing-date">
-Apr 12, 2026
-</div>
-<div class="listing-reading-time">4 min</div>
+<div class="listing-reading-time">1 min</div>
 </a>
 </div>
 </div>

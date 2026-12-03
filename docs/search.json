@@ -88,7 +88,7 @@
     "href": "blog.html",
     "title": "Blog",
     "section": "",
-    "text": "Notes on R, Bayesian thermal-tolerance models, and the occasional reproducibility rant. Most posts are written in Quarto from real R code that you can copy and adapt.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nFitting thermal death time (TDT) curves with brms\n\n\n\nR\n\nbrms\n\nggplot2\n\nthermal-tolerance\n\nbayesian\n\n\n\nA worked example of how I fit and visualise TDT curves in R using brms — from raw survival times to a clean ggplot2 figure with credible intervals.\n\n\n\n\n\nApr 12, 2026\n\n4 min\n\n\n\n\nNo matching items"
+    "text": "Notes on R, Bayesian thermal-tolerance models, and the occasional reproducibility rant. Most posts are written in Quarto from real R code that you can copy and adapt.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nBlog\n\n\nNotes on research, data analysis, and useful tools.\n\n\n\n\n1 min\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "cv.html",
@@ -100,9 +100,9 @@
   {
     "objectID": "posts/2026-04-tdt-curves-brms/index.html",
     "href": "posts/2026-04-tdt-curves-brms/index.html",
-    "title": "Fitting thermal death time (TDT) curves with brms",
+    "title": "Blog",
     "section": "",
-    "text": "Thermal death time (TDT) curves describe how survival time at a stressful temperature decreases as temperature rises. They underpin a lot of recent work on heat tolerance — including our 2024 Functional Ecology paper on intraspecific variation of heat tolerance in Drosophila. In this post I show the minimal R workflow I keep coming back to: simulate some data, fit a Bayesian linear model on the log-time, and plot the curve with credible intervals."
+    "text": "I am putting together a collection of notes, examples, and resources from my research.\nI plan to share practical tips on working with data, fitting models, making figures, and using tools such Quarto and Positron. Some posts will focus on questions from my own field, while others may be useful to researchers working in different areas.\nThis section is still under construction. I will add posts as time allows."
   },
   {
     "objectID": "posts/2026-04-tdt-curves-brms/index.html#the-packages-i-use",
@@ -264,5 +264,54 @@
     "title": "Projects",
     "section": " Independent research directions",
     "text": "Independent research directions\nAlongside my main research, I am developing independent projects that build on the comparative databases described above. These are long-term interests that I pursue in my spare time, so progress is necessarily gradual. I hope to develop them more fully once I secure a permanent research position, with greater continuity and more opportunities for collaboration.\n\nLinking cell size and genome size\nBuilding on ErythroCite, I aim to investigate how erythrocyte size scales with genome size and body size in fishes. I am particularly interested in whether these relationships follow common patterns across lineages or vary with ecological and evolutionary context. The main question is How closely does erythrocyte size track genome size across fishes?\n\n\n\n\n\n\n\nThe consequences of cell-volume evolution\nA broader ambition is to understand the physiological consequences of evolutionary changes in cell volume across vertebrates, specifically, Are evolutionary changes in cell volume associated with shifts in cell number and oxygen transport?"
+  },
+  {
+    "objectID": "posts/2026-04-tdt-curves-brms/index.html#load-the-packages",
+    "href": "posts/2026-04-tdt-curves-brms/index.html#load-the-packages",
+    "title": "Fitting thermal death time (TDT) curves with brms",
+    "section": "Load the packages",
+    "text": "Load the packages\nI use tidyverse to organise the data and make the plot, brms to fit the model, and tidybayes to get predictions.\n#| label: setup\n\nlibrary(tidyverse)\nlibrary(brms)\nlibrary(tidybayes)\n\ntheme_set(theme_minimal(base_size = 13))"
+  },
+  {
+    "objectID": "posts/2026-04-tdt-curves-brms/index.html#create-example-data",
+    "href": "posts/2026-04-tdt-curves-brms/index.html#create-example-data",
+    "title": "Fitting thermal death time (TDT) curves with brms",
+    "section": "Create example data",
+    "text": "Create example data\nFor this example, I use a straight-line relationship between temperature and log-transformed survival time:\n\\[\n\\log_{10}(t) = \\alpha + \\beta(T - 38)\n\\]\nHere:\n\n\\(t\\) is survival time in minutes.\n\\(T\\) is temperature in °C.\n\\(\\alpha\\) is the expected log-transformed survival time at 38 °C.\n\\(\\beta\\) is the slope: how much log-transformed survival time changes for each 1 °C increase.\n\nA negative slope means shorter survival times at higher temperatures.\nI simulate 10 individuals at each of five temperatures, giving 50 observations. Subtracting 38 makes the intercept easier to interpret.\n#| label: simulate\nset.seed(6955)\n\ntdt_sim &lt;- expand_grid(\n  temperature = c(36, 37, 38, 39, 40),\n  replicate = 1:10\n) |&gt;\n  mutate(\n    temp_c = temperature - 38,\n    log10_time = 1 - 0.18 * temp_c + rnorm(n(), 0, 0.08),\n    time_min = 10^log10_time\n  )\n\nhead(tdt_sim)\nIn this example, the expected survival time at 38 °C is 10 minutes because \\(\\log_{10}(10) = 1\\). I add random variation so that individuals at the same temperature have different survival times."
+  },
+  {
+    "objectID": "posts/2026-04-tdt-curves-brms/index.html#fit-the-model",
+    "href": "posts/2026-04-tdt-curves-brms/index.html#fit-the-model",
+    "title": "Fitting thermal death time (TDT) curves with brms",
+    "section": "Fit the model",
+    "text": "Fit the model\nI fit a linear model using log10_time as the response and centred temperature (temp_c) as the predictor.\nThe priors describe the values I consider plausible before fitting the model. These priors are chosen for this simulated example; they are not a general recommendation for all TDT datasets.\n#| label: fit\n\nfit &lt;- brm(\n  log10_time ~ temp_c,\n  data = tdt_sim,\n  family = gaussian(),\n  prior = c(\n    prior(normal(1, 0.5), class = \"Intercept\"),\n    prior(normal(-0.2, 0.1), class = \"b\", coef = \"temp_c\"),\n    prior(exponential(5), class = \"sigma\")\n  ),\n  chains = 4,\n  iter = 2000,\n  cores = 4,\n  seed = 2026,\n  refresh = 0\n)\n\nsummary(fit)\nThe model estimates the intercept, the slope, and the variation around the fitted line.\nBefore interpreting a model fitted to real data, check the sampling diagnostics and whether the model describes the observations well. These commands are useful starting points:\n#| label: checks\n\nplot(fit)\npp_check(fit)"
+  },
+  {
+    "objectID": "posts/2026-04-tdt-curves-brms/index.html#plot-the-fitted-relationship",
+    "href": "posts/2026-04-tdt-curves-brms/index.html#plot-the-fitted-relationship",
+    "title": "Fitting thermal death time (TDT) curves with brms",
+    "section": "Plot the fitted relationship",
+    "text": "Plot the fitted relationship\nNext, I create a sequence of temperatures across the range used in the example.\nFor each temperature, add_epred_draws() returns draws of the expected log-transformed survival time. These draws let me plot the fitted line and its uncertainty.\n#| label: predictions\n\nnew_temp &lt;- tibble(\n  temperature = seq(36, 40, length.out = 100)\n) |&gt;\n  mutate(temp_c = temperature - 38)\n\npost_pred &lt;- new_temp |&gt;\n  add_epred_draws(fit, ndraws = 500)\nI then plot the observations, the fitted line, and a 95% credible interval.\n#| label: plot\n#| fig-cap: \"TDT relationship fitted to simulated data. Points show individual observations. The line shows the posterior median, and the shaded area shows the 95% credible interval for the expected log-transformed survival time.\"\n\nggplot(post_pred, aes(x = temperature, y = .epred)) +\n  stat_lineribbon(\n    .width = 0.95,\n    fill = \"#5f7d63\",\n    colour = \"#3e5642\",\n    alpha = 0.3\n  ) +\n  geom_point(\n    data = tdt_sim,\n    aes(x = temperature, y = log10_time),\n    inherit.aes = FALSE,\n    alpha = 0.6,\n    colour = \"#3e5642\",\n    size = 2\n  ) +\n  labs(\n    x = \"Temperature (°C)\",\n    y = expression(log~\"survival time (min)\"),[3]\n    title = \"Thermal death time relationship\",\n    subtitle = \"Simulated data\"\n  )\nThe shaded area shows uncertainty in the fitted relationship. It does not show the range in which 95% of individual survival times are expected to fall.\nThe relationship appears as a straight line because survival time is plotted on a log scale."
+  },
+  {
+    "objectID": "posts/2026-04-tdt-curves-brms/index.html#why-use-a-bayesian-model",
+    "href": "posts/2026-04-tdt-curves-brms/index.html#why-use-a-bayesian-model",
+    "title": "Fitting thermal death time (TDT) curves with brms",
+    "section": "Why use a Bayesian model?",
+    "text": "Why use a Bayesian model?\nFor this type of analysis, I find Bayesian models useful for three main reasons:\n\nThey provide estimates and uncertainty for the slope and fitted survival times.\nThey make it easier to carry uncertainty through later calculations, such as estimating the temperature associated with a given survival time.\nThey can be extended to compare lines, populations, or species within the same model.\n\nFor example, if the data include several fly lines, I could allow each line to have its own intercept and slope:\nlog10_time ~ temp_c + (temp_c | line)\nThis would require a dataset with a line column and enough observations to estimate these differences."
+  },
+  {
+    "objectID": "posts/2026-04-tdt-curves-brms/index.html#further-reading",
+    "href": "posts/2026-04-tdt-curves-brms/index.html#further-reading",
+    "title": "Fitting thermal death time (TDT) curves with brms",
+    "section": "Further reading",
+    "text": "Further reading\nFor more examples of Bayesian models in R, see Solomon Kurz’s Statistical rethinking with brms, ggplot2, and the tidyverse.\nFor background on temperature and exposure time in heat-tolerance studies, see Rezende et al. (2014) and Chapter 5 of Tang et al., 2007"
+  },
+  {
+    "objectID": "posts/2026-04-tdt-curves-brms/index.html#under-construction",
+    "href": "posts/2026-04-tdt-curves-brms/index.html#under-construction",
+    "title": "Blog",
+    "section": "",
+    "text": "I am putting together a collection of notes, examples, and resources from my research.\nI plan to share practical tips on working with data, fitting models, making figures, and using tools such Quarto and Positron. Some posts will focus on questions from my own field, while others may be useful to researchers working in different areas.\nThis section is still under construction. I will add posts as time allows."
   }
 ]
