@@ -32,7 +32,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "A central thread in my work is understanding how body size shapes physiological organisation across species, and how these relationships can improve predictions of internal chemical exposure.Since 2025, I have been a postdoctoral researcher in the Department of Environmental Science at Radboud University, the Netherlands. I work on The Power of Size, an ERC Advanced Grant project led by Prof. A. Jan Hendriks.  A key part of my work is developing an open organ-size database to provide anatomical parameters for PBK models. Through this resource, I aim to connect comparative physiology with toxicokinetic modelling and improve exposure predictions for species with limited experimental data."
+    "text": "A central thread in my work is understanding how body size shapes physiological organisation across species, and how these relationships can improve predictions of internal chemical exposure. Since 2025, I have been a postdoctoral researcher in the Department of Environmental Science at Radboud University, the Netherlands. I work on The Power of Size, an ERC Advanced Grant project led by Prof. A. Jan Hendriks.\n\n\n\n\n\nA key part of my work is developing an open organ-size database to provide anatomical parameters for PBK models. Through this resource, I aim to connect comparative physiology with toxicokinetic modelling and improve exposure predictions for species with limited experimental data."
   },
   {
     "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120746865726d6f6d657465722d68616c66203e7d7d-thermal-tolerance-and-the-limits-of-life",
@@ -228,7 +228,7 @@
     "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612072756c6572203e7d7d-the-power-of-size-scaling-of-organs",
     "title": "Projects",
     "section": "",
-    "text": "A central thread in my work is understanding how body size shapes physiological organisation across species, and how these relationships can improve predictions of internal chemical exposure.Since 2025, I have been a postdoctoral researcher in the Department of Environmental Science at Radboud University, the Netherlands. I work on The Power of Size, an ERC Advanced Grant project led by Prof. A. Jan Hendriks.  A key part of my work is developing an open organ-size database to provide anatomical parameters for PBK models. Through this resource, I aim to connect comparative physiology with toxicokinetic modelling and improve exposure predictions for species with limited experimental data."
+    "text": "A central thread in my work is understanding how body size shapes physiological organisation across species, and how these relationships can improve predictions of internal chemical exposure. Since 2025, I have been a postdoctoral researcher in the Department of Environmental Science at Radboud University, the Netherlands. I work on The Power of Size, an ERC Advanced Grant project led by Prof. A. Jan Hendriks.\n\n\n\n\n\nA key part of my work is developing an open organ-size database to provide anatomical parameters for PBK models. Through this resource, I aim to connect comparative physiology with toxicokinetic modelling and improve exposure predictions for species with limited experimental data."
   },
   {
     "objectID": "projects.html#open-figure-as-pdf",
@@ -243,5 +243,26 @@
     "title": "Projects",
     "section": "See organ coverage",
     "text": "See organ coverage"
+  },
+  {
+    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-open-databases-for-comparative-approaches",
+    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-open-databases-for-comparative-approaches",
+    "title": "Projects",
+    "section": " Open databases for comparative approaches",
+    "text": "Open databases for comparative approaches\nComparatve approches lives or dies on the quality of its underlying data. I lead other iniciatives that pull together physiological measurements to a global scale.\nI am currently particularly interested in the following questions:\n\nHow do metabolic rates of ectotherms shift along temperature, oxygen, and body-size gradients globally?\nDoes erythrocyte size in fishes mirror body-size and oxygen-availability patterns?\nHow can we make these databases reusable, versioned, and citeable for the next generation of researchers?\n\n\nMetaR ErythroCite Organ-size DB"
+  },
+  {
+    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-databases-for-comparative-approaches",
+    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-databases-for-comparative-approaches",
+    "title": "Projects",
+    "section": " Databases for comparative approaches",
+    "text": "Databases for comparative approaches\nComparative approaches lives or dies on the quality of its underlying data. I lead initiatives that pull together physiological measurements to a global scale.\nI am currently particularly interested in the following questions:\n\nHow do metabolic rates of ectotherms shift along temperature, oxygen, and body-size gradients globally?\nDoes erythrocyte size in fishes mirror body-size and oxygen-availability patterns?\nHow can we make these databases reusable, versioned, and citeable for the next generation of researchers?\n\n\nMetaR ErythroCite Organ-size DB"
+  },
+  {
+    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736565646c696e67203e7d7d-independent-research-directions",
+    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736565646c696e67203e7d7d-independent-research-directions",
+    "title": "Projects",
+    "section": " Independent research directions",
+    "text": "Independent research directions\nAlongside my main research, I am developing independent projects that build on the comparative databases described above. These are long-term interests that I pursue in my spare time, so progress is necessarily gradual. I hope to develop them more fully once I secure a permanent research position, with greater continuity and more opportunities for collaboration.\n\nLinking cell size and genome size\nBuilding on ErythroCite, I aim to investigate how erythrocyte size scales with genome size and body size in fishes. I am particularly interested in whether these relationships follow common patterns across lineages or vary with ecological and evolutionary context. The main question is How closely does erythrocyte size track genome size across fishes?\n\n\n\n\n\n\n\nThe consequences of cell-volume evolution\nA broader ambition is to understand the physiological consequences of evolutionary changes in cell volume across vertebrates, specifically, Are evolutionary changes in cell volume associated with shifts in cell number and oxygen transport?"
   }
 ]

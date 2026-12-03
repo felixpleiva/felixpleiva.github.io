@@ -7,15 +7,17 @@ toc: false
 
 ## {{< fa ruler >}} The Power of Size: scaling of organs
 
-A central thread in my work is understanding how body size shapes physiological organisation across species, and how these relationships can improve predictions of internal chemical exposure.Since 2025, I have been a postdoctoral researcher in the Department of Environmental Science at Radboud University, the Netherlands. I work on [The Power of Size](https://www.ru.nl/en/research/research-projects/the-power-of-size), an ERC Advanced Grant project led by Prof. A. Jan Hendriks.
-![](images/organ-tree.png){width=100% fig-align="center" fig-alt="Organ coverage"}
+A central thread in my work is understanding how body size shapes physiological organisation across species, and how these relationships can improve predictions of internal chemical exposure. Since 2025, I have been a postdoctoral researcher in the Department of Environmental Science at Radboud University, the Netherlands. I work on [The Power of Size](https://www.ru.nl/en/research/research-projects/the-power-of-size), an ERC Advanced Grant project led by Prof. A. Jan Hendriks.
+
+![](images/organ-tree.png){width=80% fig-align="center"}
+
 A key part of my work is developing an open organ-size database to provide anatomical parameters for PBK models. Through this resource, I aim to connect comparative physiology with toxicokinetic modelling and improve exposure predictions for species with limited experimental data.
 
 ---
 
-## {{< fa database >}} Open databases for macrophysiology
+## {{< fa database >}} Databases for comparative approaches
 
-Macrophysiology lives or dies on the quality of its underlying data. I lead two open, community-oriented databases that pull together physiological measurements at scales no single lab could achieve.
+Comparative approaches lives or dies on the quality of its underlying data. I lead initiatives that pull together physiological measurements to a global scale.
 
 I am currently particularly interested in the following questions:
 
@@ -24,7 +26,25 @@ I am currently particularly interested in the following questions:
 3. *How can we make these databases reusable, versioned, and citeable for the next generation of researchers?*
 
 ::: {.proj-buttons}
-[MetaR — metabolic rates](https://github.com/felixpleiva/MetaR){.proj-btn}
-[ErythroCite — RBC sizes](https://github.com/felixpleiva/ErythroCite){.proj-btn}
-[Organ-size DB](https://github.com/felixpleiva/organ_size_DB){.proj-btn}
+[MetaR](https://github.com/felixpleiva/MetaR){.proj-btn}
+[ErythroCite](https://felixpleiva.github.io/ErythroCite/){.proj-btn}
+[Organ-size DB](https://felixpleiva-organ-size-database.share.connect.posit.cloud/){.proj-btn}
 :::
+
+---
+
+## {{< fa seedling >}} Independent research directions
+
+Alongside my main research, I am developing independent projects that build on the comparative databases described above. These are long-term interests that I pursue in my spare time, so progress is necessarily gradual. I hope to develop them more fully once I secure a permanent research position, with greater continuity and more opportunities for collaboration.
+
+### Linking cell size and genome size
+
+Building on *ErythroCite*, I aim to investigate how erythrocyte size scales with genome size and body size in fishes. I am particularly interested in whether these relationships follow common patterns across lineages or vary with ecological and evolutionary context. The main question is *How closely does erythrocyte size track genome size across fishes?*
+
+![](images/genome-scaling.png){width=70% fig-align="center"}
+
+### The consequences of cell-volume evolution
+
+A broader ambition is to understand the physiological consequences of evolutionary changes in cell volume across vertebrates, specifically, *Are evolutionary changes in cell volume associated with shifts in cell number and oxygen transport?*
+
+![](images/rbc-variation.png){width=60% fig-align="center"}
