@@ -35,13 +35,6 @@
     "text": "A central thread in my work is understanding how body size shapes physiological organisation across species, and how these relationships can improve predictions of internal chemical exposure. Since 2025, I have been a postdoctoral researcher in the Department of Environmental Science at Radboud University, the Netherlands. I work on The Power of Size, an ERC Advanced Grant project led by Prof. A. Jan Hendriks.\n\n\n\n\n\nA key part of my work is developing an open organ-size database to provide anatomical parameters for PBK models. Through this resource, I aim to connect comparative physiology with toxicokinetic modelling and improve exposure predictions for species with limited experimental data.\n\nOrgan-size DB"
   },
   {
-    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-databases-for-comparative-approaches",
-    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-databases-for-comparative-approaches",
-    "title": "Projects",
-    "section": " Databases for comparative approaches",
-    "text": "Databases for comparative approaches\nComparative approaches lives or dies on the quality of its underlying data. I lead initiatives that pull together physiological measurements to a global scale.\nI am currently particularly interested in the following questions:\n\nHow do metabolic rates of ectotherms shift along temperature, oxygen, and body-size gradients globally?\nDoes erythrocyte size in fishes mirror body-size and oxygen-availability patterns?\nHow can we make these databases reusable, versioned, and citeable for the next generation of researchers?\n\n\nMetaR"
-  },
-  {
     "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736565646c696e67203e7d7d-independent-research-directions",
     "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736565646c696e67203e7d7d-independent-research-directions",
     "title": "Projects",
@@ -49,11 +42,18 @@
     "text": "Independent research directions\nAlongside my main research, I am developing independent projects that build on the comparative databases described above. These are long-term interests that I pursue in my spare time, so progress is necessarily gradual. I hope to develop them more fully once I secure a permanent research position, with greater continuity and more opportunities for collaboration.\n\nLinking cell size and genome size\nBuilding on ErythroCite, I aim to investigate how erythrocyte size scales with genome size and body size in fishes. I am particularly interested in whether these relationships follow common patterns across lineages or vary with ecological and evolutionary context.\n\n\n\n\n\n\nErythroCite\n\n\n\nThe consequences of cell-volume evolution\nA broader ambition is to understand the physiological consequences of evolutionary changes in cell volume across vertebrates, specifically, with shifts in cell number and oxygen transport."
   },
   {
+    "objectID": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-databases-for-comparative-approaches",
+    "href": "projects.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206461746162617365203e7d7d-databases-for-comparative-approaches",
+    "title": "Projects",
+    "section": " Databases for comparative approaches",
+    "text": "Databases for comparative approaches\nComparative approaches lives or dies on the quality of its underlying data. I lead initiatives that pull together physiological measurements to a global scale.\nI am currently particularly interested in the following questions:\n\nHow do metabolic rates of ectotherms shift along temperature, oxygen, and body-size gradients globally?\nDoes erythrocyte size in fishes mirror body-size and oxygen-availability patterns?\nHow can we make these databases reusable, versioned, and citeable for the next generation of researchers?\n\n\nMetaR"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Félix P. Leiva",
     "section": "",
-    "text": "Postdoctoral Researcher\n\n\nRadboud University\n\n\n    \n\n\n\n\nI am from Chile 🇨🇱, where I grew up as an artisanal fisherman, catching Southern hake and other delicious fish. I started fishing at the age of 12, spending my summer and winter school holidays at sea. Even now, those early days still bring a lump to my throat — a source of great pride and good memories.\nMy research combines comparative physiology and biological scaling to understand how animals differ in their structure and function. I am particularly interested in how body size, organ size, cell size, and genome size relate to physiology and environmental tolerance. I use comparative datasets, statistical models, and experiments to explore these relationships across species.\nMy current work also extends into comparative toxicology. I am developing an open organ-size database to support models that predict internal chemical exposure, particularly in species with limited data."
+    "text": "Postdoctoral Researcher\n\n\nRadboud University\n\n\n    \n\n\n\n\nI am from Chile 🇨🇱, where I grew up as an artisanal fisherman, catching Southern hake and other delicious fish. I started fishing at the age of 12, spending my summer and winter school holidays at sea. Even now, those early days still bring a lump to my throat — a source of great pride and good memories.\nMy research combines comparative physiology, biological scaling and comparative toxicology to understand how animals differ in their structure and function. I am particularly interested in how body size, organ size, cell size, and genome size relate to physiology and environmental tolerance. I use comparative datasets and statistical models to explore these relationships across species."
   },
   {
     "objectID": "index.html#interests",
