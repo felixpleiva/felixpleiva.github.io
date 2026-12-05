@@ -13,7 +13,30 @@ A central thread in my work is understanding how body size shapes physiological 
 
 A key part of my work is developing an open organ-size database to provide anatomical parameters for PBK models. Through this resource, I aim to connect comparative physiology with toxicokinetic modelling and improve exposure predictions for species with limited experimental data.
 
+::: {.proj-buttons}
+[Organ-size DB](https://felixpleiva-organ-size-database.share.connect.posit.cloud/){.proj-btn}
+:::
 ---
+
+## {{< fa seedling >}} Independent research directions
+
+Alongside my main research, I am developing independent projects that build on the comparative databases described above. These are long-term interests that I pursue in my spare time, so progress is necessarily gradual. I hope to develop them more fully once I secure a permanent research position, with greater continuity and more opportunities for collaboration.
+
+### Linking cell size and genome size
+
+Building on *ErythroCite*, I aim to investigate how erythrocyte size scales with genome size and body size in fishes. I am particularly interested in whether these relationships follow common patterns across lineages or vary with ecological and evolutionary context.
+
+![](images/genome-scaling.png){width=70% fig-align="center"}
+
+::: {.proj-buttons}
+[ErythroCite](https://felixpleiva.github.io/ErythroCite/){.proj-btn}
+:::
+
+### The consequences of cell-volume evolution
+
+A broader ambition is to understand the physiological consequences of evolutionary changes in cell volume across vertebrates, specifically, with shifts in cell number and oxygen transport.
+
+![](images/rbc-variation.png){width=60% fig-align="center"}
 
 ## {{< fa database >}} Databases for comparative approaches
 
@@ -27,24 +50,6 @@ I am currently particularly interested in the following questions:
 
 ::: {.proj-buttons}
 [MetaR](https://github.com/felixpleiva/MetaR){.proj-btn}
-[ErythroCite](https://felixpleiva.github.io/ErythroCite/){.proj-btn}
-[Organ-size DB](https://felixpleiva-organ-size-database.share.connect.posit.cloud/){.proj-btn}
 :::
 
 ---
-
-## {{< fa seedling >}} Independent research directions
-
-Alongside my main research, I am developing independent projects that build on the comparative databases described above. These are long-term interests that I pursue in my spare time, so progress is necessarily gradual. I hope to develop them more fully once I secure a permanent research position, with greater continuity and more opportunities for collaboration.
-
-### Linking cell size and genome size
-
-Building on *ErythroCite*, I aim to investigate how erythrocyte size scales with genome size and body size in fishes. I am particularly interested in whether these relationships follow common patterns across lineages or vary with ecological and evolutionary context.
-
-![](images/genome-scaling.png){width=70% fig-align="center"}
-
-### The consequences of cell-volume evolution
-
-A broader ambition is to understand the physiological consequences of evolutionary changes in cell volume across vertebrates, specifically, with shifts in cell number and oxygen transport.
-
-![](images/rbc-variation.png){width=60% fig-align="center"}
